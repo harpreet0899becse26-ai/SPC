@@ -1,0 +1,25 @@
+/* Transpose of a Matrix */
+
+#include <stdio.h>
+
+int main()
+{
+    int m, n, a[20][20];
+    scanf("%d %d", &m, &n);
+    for(int i=0;i<m;i++)
+    {
+        for(int j=0;j<n;j++)
+        {
+            scanf("%d", &a[i][j]);
+        }
+    }
+    for(int j=0;j<n;j++)
+    {
+        for(int i=0;i<m;i++)
+        {
+            printf("%d ", a[i][j]);
+        }
+        printf("\n");
+    }
+    return 0;
+}
